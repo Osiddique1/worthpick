@@ -19,7 +19,7 @@ jobs:
       - name: Site checks (secrets, links, alt text, titles, size budget)
         run: python tools/check_site.py
       - name: Scan the whole history for leaked secrets
-        uses: gitleaks/gitleaks-action@v2
+        uses: gitleaks/gitleaks-action@v3
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Check outside links weekly (affiliate links and stores)
