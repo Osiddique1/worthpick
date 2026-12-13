@@ -1,0 +1,31 @@
+/* 3D welcome screen. Hidden unless theme.js decided to show it (.has-intro). */
+.intro { display: none; }
+.has-intro .intro { position: fixed; inset: 0; z-index: 95; display: block; background: #131417; color: #ECEDEF; transition: opacity 500ms var(--ease); }
+.has-intro body { overflow: hidden; }
+
+.intro.is-leaving { opacity: 0; pointer-events: none; }
+.intro__canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; opacity: 0; transition: opacity 800ms var(--ease); }
+.intro.is-ready .intro__canvas { opacity: 1; }
+.intro__ui { position: absolute; inset: 0; display: grid; grid-template-rows: auto 1fr auto; padding: 24px var(--edge); pointer-events: none; }
+.intro__logo { height: 28px; width: auto; }
+.intro__skip { position: absolute; top: 20px; right: var(--edge); height: 36px; padding: 0 12px; border: 1px solid rgba(236,237,239,.16); border-radius: var(--r-control); background: rgba(19,20,23,.5); color: #A7ABB2; font-size: 14px; cursor: pointer; pointer-events: auto; transition: color var(--fast) var(--ease), border-color var(--fast) var(--ease); }
+.intro__skip:hover { color: #ECEDEF; border-color: rgba(236,237,239,.4); }
+.intro__copy { grid-row: 3; display: grid; justify-items: center; gap: 12px; padding-bottom: 24px; text-align: center; opacity: 0; transform: translateY(12px); transition: opacity 600ms var(--ease) 300ms, transform 600ms var(--ease) 300ms; }
+.intro.is-ready .intro__copy { opacity: 1; transform: none; }
+.intro__eyebrow { color: #A7ABB2; font-size: 14px; line-height: 20px; }
+.intro__title { font-size: 40px; line-height: 44px; font-weight: 600; }
+@media (min-width: 768px) { .intro__title { font-size: 64px; line-height: 68px; } .intro__copy { padding-bottom: 48px; } }
+.intro__enter { pointer-events: auto; margin-top: 8px; }
+.intro__hint { color: #8B9098; font-size: 12px; line-height: 16px; }
+.intro__loading { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); color: #8B9098; font-size: 14px; transition: opacity 300ms var(--ease); }
+.intro.is-ready .intro__loading { opacity: 0; }
+
+/* Light mode intro: follows the visitor's light/dark setting */
+:root[data-theme="light"] .has-intro .intro, :root.has-intro[data-theme="light"] .intro { background: #F4F5F7; color: #16181C; }
+:root[data-theme="light"] .intro__eyebrow, :root[data-theme="light"] .intro__skip { color: #474B52; }
+:root[data-theme="light"] .intro__hint, :root[data-theme="light"] .intro__social, :root[data-theme="light"] .intro__loading { color: #5E636B; }
+:root[data-theme="light"] .intro__skip { background: rgba(255,255,255,.6); border-color: rgba(22,24,28,.16); }
+:root[data-theme="light"] .intro__skip:hover { color: #16181C; border-color: rgba(22,24,28,.4); }
+:root[data-theme="light"] .intro__giant { -webkit-text-stroke-color: rgba(22,24,28,.12); }
+:root[data-theme="light"] .intro__social-link { color: #474B52; }
+:root[data-theme="light"] .intro__social-link:hover { background: rgba(22,24,28,.06); }

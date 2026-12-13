@@ -1,0 +1,24 @@
+# Rebuilds assets/js/picks.js whenever the catalog changes (for example after a save in /admin).
+name: Build catalog
+on:
+  push:
+    branches: [main]
+    paths: ["data/**"]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python tools/build_picks.py
+      - run: python tools/check_site.py
+      - name: Commit the rebuilt file
+        run: |
+          git config user.name "worthpick-bot"
+          git config user.email "worthpick-bot@users.noreply.github.com"
+          git add assets/js/picks.js
+          git diff --cached --quiet || git commit -m "Rebuild catalog"
+          git push

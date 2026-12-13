@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /tools/
+Disallow: /data/
+
+Sitemap: https://www.theworthpick.com/sitemap.xml

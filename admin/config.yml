@@ -1,0 +1,55 @@
+# WorthPick admin (Sveltia CMS). Repository already set below.
+# e.g. omarsiddique/worthpick. Sign in with "Sign in with GitHub" (needs an auth helper) or
+# "Sign in using access token" (a fine-grained GitHub token with Contents: read and write on this repo only).
+backend:
+  name: github
+  repo: Osiddique1/worthpick
+  branch: main
+media_folder: assets/img/products
+public_folder: /assets/img/products
+site_url: https://www.theworthpick.com
+collections:
+  - name: catalog
+    label: Catalog
+    files:
+      - name: picks
+        label: Picks
+        file: data/picks.json
+        fields:
+          - name: picks
+            label: Picks
+            widget: list
+            summary: "{{fields.name}} ({{fields.cat}})"
+            fields:
+              - { name: id, label: "ID (letters, numbers, dashes)", widget: string, pattern: ['^[a-z0-9-]{1,40}$', "Lowercase letters, numbers and dashes only"] }
+              - { name: sample, label: "Sample (placeholder, not a real pick yet)", widget: boolean, default: false }
+              - { name: cat, label: Category, widget: select, options: [watches, clothing, furniture, home, useful, fitness] }
+              - { name: name, label: Product name, widget: string }
+              - { name: seller, label: Seller, widget: select, options: ["Official brand store", "Authorized retailer"] }
+              - { name: url, label: "Affiliate link (https only)", widget: string, required: false, pattern: ['^https://', "Must start with https://"] }
+              - { name: image, label: "Product image (only if the affiliate program allows it)", widget: image, required: false }
+              - { name: rating, label: "Rating (from the source, never invented)", widget: number, value_type: float, min: 0, max: 5, step: 0.1 }
+              - { name: reviews, label: Number of reviews, widget: number, value_type: int, min: 0 }
+              - { name: ratingSource, label: "Rating source", widget: select, options: ["brand store", "retailer"] }
+              - { name: priceMin, label: "Lowest price (€)", widget: number, value_type: int, min: 0 }
+              - { name: priceMax, label: "Highest price (€)", widget: number, value_type: int, min: 0 }
+              - { name: deal, label: "Deal badge (e.g. -15%)", widget: string, required: false }
+              - { name: returns, label: Return policy, widget: string }
+              - { name: halal, label: "Halal note (write Halal-screened, never certified)", widget: string, required: false }
+              - { name: why, label: Why we picked it, widget: text }
+              - { name: checked, label: "Checked on", widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+              - { name: keywords, label: "Search words (all 7 languages)", widget: string }
+              - name: details
+                label: Details
+                widget: object
+                fields:
+                  - { name: about, label: Description, widget: text, required: false }
+                  - { name: pros, label: Good points, widget: list, required: false }
+                  - { name: cons, label: Keep in mind, widget: list, required: false }
+                  - name: specs
+                    label: Specs
+                    widget: list
+                    required: false
+                    fields:
+                      - { name: label, label: Label, widget: string }
+                      - { name: value, label: Value, widget: string }

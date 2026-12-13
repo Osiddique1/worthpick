@@ -1,0 +1,30 @@
+# Runs on every change and every Monday: secrets scan, broken links, missing alt text, page budget.
+name: Site checks
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "17 6 * * 1"
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Site checks (secrets, links, alt text, titles, size budget)
+        run: python tools/check_site.py
+      - name: Scan the whole history for leaked secrets
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Check outside links weekly (affiliate links and stores)
+        if: github.event_name == 'schedule'
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --timeout 15 --max-retries 2 --accept 200,206,429 --exclude-mailto "./**/*.html"
+          fail: false

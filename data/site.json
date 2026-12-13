@@ -1,0 +1,130 @@
+{
+  "categories": [
+    {
+      "id": "watches",
+      "name": "Watches",
+      "icon": "watch"
+    },
+    {
+      "id": "clothing",
+      "name": "Clothing",
+      "icon": "shirt"
+    },
+    {
+      "id": "furniture",
+      "name": "Furniture",
+      "icon": "chair"
+    },
+    {
+      "id": "home",
+      "name": "Home",
+      "icon": "lamp"
+    },
+    {
+      "id": "useful",
+      "name": "Useful finds",
+      "icon": "tool"
+    },
+    {
+      "id": "fitness",
+      "name": "Fitness",
+      "icon": "dumbbell"
+    }
+  ],
+  "categoryInfo": {
+    "watches": {
+      "line": "Mechanical, solar and everyday watches from the brands' own stores.",
+      "tags": [
+        "Automatic",
+        "Solar",
+        "Field",
+        "Dress"
+      ]
+    },
+    "clothing": {
+      "line": "Wardrobe basics in natural fabrics that last more than one season.",
+      "tags": [
+        "Merino",
+        "Rain jackets",
+        "Basics",
+        "Layers"
+      ]
+    },
+    "furniture": {
+      "line": "Solid pieces for small flats: shelves, chairs and desks that hold up.",
+      "tags": [
+        "Solid wood",
+        "Office",
+        "Storage",
+        "Small spaces"
+      ]
+    },
+    "home": {
+      "line": "Lamps, kitchen and bedroom things you use every single day.",
+      "tags": [
+        "Lighting",
+        "Kitchen",
+        "Bedroom",
+        "Halal-screened"
+      ]
+    },
+    "useful": {
+      "line": "Clever, well-made objects most people have never heard of.",
+      "tags": [
+        "Tools",
+        "Carry",
+        "Everyday",
+        "Under €50"
+      ]
+    },
+    "fitness": {
+      "line": "Home-gym and running gear that earns its space.",
+      "tags": [
+        "Home gym",
+        "Running",
+        "Strength",
+        "Recovery"
+      ]
+    }
+  },
+  "needs": {
+    "gifts": {
+      "name": "Gift ideas",
+      "ids": [
+        "p01",
+        "p03",
+        "p07",
+        "p10",
+        "p14"
+      ]
+    },
+    "office": {
+      "name": "Home office",
+      "ids": [
+        "p06",
+        "p07",
+        "p05",
+        "p09",
+        "p10"
+      ]
+    },
+    "kitchen": {
+      "name": "Kitchen and home",
+      "ids": [
+        "p08",
+        "p13",
+        "p10",
+        "p07"
+      ]
+    },
+    "training": {
+      "name": "Training",
+      "ids": [
+        "p11",
+        "p12",
+        "p10",
+        "p04"
+      ]
+    }
+  }
+}

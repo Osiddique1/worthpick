@@ -1,0 +1,5 @@
+Contact: mailto:omarsiddique.sit@gmail.com
+Expires: 2027-12-03T00:00:00Z
+Preferred-Languages: en, fr
+Canonical: https://www.theworthpick.com/.well-known/security.txt
+Policy: https://www.theworthpick.com/legal-notice.html
