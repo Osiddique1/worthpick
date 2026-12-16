@@ -28,11 +28,11 @@ collections:
               - { name: seller, label: Seller, widget: select, options: ["Official brand store", "Authorized retailer"] }
               - { name: url, label: "Affiliate link (https only)", widget: string, required: false, pattern: ['^https://', "Must start with https://"] }
               - { name: image, label: "Product image (only if the affiliate program allows it)", widget: image, required: false }
-              - { name: rating, label: "Rating (from the source, never invented)", widget: number, value_type: float, min: 0, max: 5, step: 0.1 }
-              - { name: reviews, label: Number of reviews, widget: number, value_type: int, min: 0 }
-              - { name: ratingSource, label: "Rating source", widget: select, options: ["brand store", "retailer"] }
-              - { name: priceMin, label: "Lowest price (€)", widget: number, value_type: int, min: 0 }
-              - { name: priceMax, label: "Highest price (€)", widget: number, value_type: int, min: 0 }
+              - { name: rating, label: "Rating (from the source, never invented)", widget: number, value_type: float, min: 0, max: 5, step: 0.1 , required: false }
+              - { name: reviews, label: Number of reviews, widget: number, value_type: int, min: 0 , required: false }
+              - { name: ratingSource, label: "Rating source", widget: select, options: ["brand store", "retailer"] , required: false }
+              - { name: priceMin, label: "Lowest price (€)", widget: number, value_type: float, min: 0 }
+              - { name: priceMax, label: "Highest price (€)", widget: number, value_type: float, min: 0 }
               - { name: deal, label: "Deal badge (e.g. -15%)", widget: string, required: false }
               - { name: returns, label: Return policy, widget: string }
               - { name: halal, label: "Halal note (write Halal-screened, never certified)", widget: string, required: false }
