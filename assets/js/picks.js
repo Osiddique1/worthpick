@@ -1,5 +1,5 @@
 /* GENERATED from data/picks.json and data/site.json by tools/build_picks.py. Edit those files (or use /admin), not this one.
-   Amazon: never type prices or ratings by hand. */
+   SAMPLE DATA: replace each pick with a real, checked one before launch. Amazon: never type prices or ratings by hand. */
 window.WP_CATEGORIES = [
  {
   "id": "watches",
