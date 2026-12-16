@@ -16,7 +16,7 @@ for p in data["picks"]:
     details[p["id"]] = d
     picks.append(p)
 out = ("/* GENERATED from data/picks.json and data/site.json by tools/build_picks.py. Edit those files (or use /admin), not this one.\n"
-       "   SAMPLE DATA: replace each pick with a real, checked one before launch. Amazon: never type prices or ratings by hand. */\n"
+       "   Amazon: never type prices or ratings by hand. */\n"
        "window.WP_CATEGORIES = " + json.dumps(site["categories"], ensure_ascii=False, indent=1) + ";\n"
        "window.WP_PICKS = " + json.dumps(picks, ensure_ascii=False, indent=1) + ";\n"
        "window.WP_DETAILS = " + json.dumps(details, ensure_ascii=False, indent=1) + ";\n"
