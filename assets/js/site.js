@@ -18,7 +18,7 @@
   }
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function debounce(fn, ms) { var t; return function () { var a = arguments, me = this; clearTimeout(t); t = setTimeout(function () { fn.apply(me, a); }, ms); }; }
-  var money = new Intl.NumberFormat("en-IE", { style: "currency", currency: "EUR", maximumFractionDigits: 0 });
+  var money = new Intl.NumberFormat("en-IE", { style: "currency", currency: "EUR", minimumFractionDigits: 0, maximumFractionDigits: 2 });
   var dateFmt = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", year: "numeric" });
   function norm(s) { return String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
 
@@ -141,7 +141,7 @@
         (!state.q || state.qIds.indexOf(p.id) !== -1);
     });
     var s = state.sort;
-    if (s === "rating") l = l.slice().sort(function (a, b) { return b.rating - a.rating; });
+    if (s === "rating") l = l.slice().sort(function (a, b) { return (b.rating || 0) - (a.rating || 0); });
     if (s === "price-asc") l = l.slice().sort(function (a, b) { return a.priceMin - b.priceMin; });
     if (s === "price-desc") l = l.slice().sort(function (a, b) { return b.priceMin - a.priceMin; });
     return l;
@@ -171,11 +171,11 @@
       '<div class="card__body">' +
         '<p class="card__seller">' + esc(p.seller) + "</p>" +
         '<h3 class="card__title">' + esc(p.name) + "</h3>" +
-        '<p class="card__rating">' + icon("star") + "<span>" + p.rating.toFixed(1) + " · " + p.reviews.toLocaleString("en-GB") + " reviews on the " + esc(p.ratingSource) + "</span></p>" +
+        '<p class="card__rating">' + icon("star") + "<span>" + (p.rating != null ? p.rating.toFixed(1) + " · " + p.reviews.toLocaleString("en-GB") + " reviews on the " + esc(p.ratingSource) : "No store rating shown yet") + "</span></p>" +
         '<p class="card__why">' + esc(p.why) + "</p>" +
         '<p class="card__meta"><span>' + esc(p.returns) + "</span>" +
           (p.halal ? '<span class="card__halal">' + icon("tick") + esc(p.halal) + "</span>" : "") + "</p>" +
-        '<p class="card__price">' + money.format(p.priceMin) + "–" + money.format(p.priceMax) + " <small>may change</small></p>" +
+        '<p class="card__price">' + (p.priceMin === p.priceMax ? money.format(p.priceMin) : money.format(p.priceMin) + "–" + money.format(p.priceMax)) + " <small>may change</small></p>" +
         '<span class="card__checked">' + icon("tick") + '<span class="lbl">Checked on </span><time datetime="' + p.checked + '">' + checked + "</time></span>" +
         '<a class="btn btn--primary" href="' + esc(safeUrl(p.url)) + '" rel="sponsored noopener" target="_blank" data-offer aria-label="See the offer for ' + esc(p.name) + ' (opens the store in a new tab)">See the offer' + icon("out") + "</a>" +
       "</div></article>";
@@ -197,7 +197,7 @@
   }
   /* ---------- Home page lists (top picks, deals, hidden gems, shelves) ---------- */
   function homeList(kind) {
-    if (kind === "featured") return PICKS.slice().sort(function (a, b) { return b.rating - a.rating; }).slice(0, 8);
+    if (kind === "featured") return PICKS.slice().sort(function (a, b) { return (b.rating || 0) - (a.rating || 0); }).slice(0, 8);
     if (kind === "deals") return PICKS.filter(function (p) { return p.deal; }).slice(0, 4);
     if (kind === "recent") { var r = []; try { r = JSON.parse(localStorage.getItem("wp-recent")) || []; } catch (e) {} return r.map(function (id) { return PICKS.filter(function (p) { return p.id === id; })[0]; }).filter(Boolean).slice(0, 4); }
     if (kind === "gems") return PICKS.filter(function (p) { return p.cat === "useful" || p.cat === "home"; }).slice(0, 4);
@@ -234,8 +234,8 @@
   if (shelves) shelves.innerHTML = CATS.map(function (c, i) {
     var l = inCat(c.id), info = INFO[c.id] || {};
     var lo = Math.min.apply(null, l.map(function (p) { return p.priceMin; })), hi = Math.max.apply(null, l.map(function (p) { return p.priceMax; }));
-    var avg = l.reduce(function (a, p) { return a + p.rating; }, 0) / (l.length || 1);
-    var top = l.slice().sort(function (a, b) { return b.rating - a.rating; })[0];
+    var rated = l.filter(function (p) { return p.rating != null; }); var avg = rated.reduce(function (a, p) { return a + p.rating; }, 0) / (rated.length || 1);
+    var top = l.slice().sort(function (a, b) { return (b.rating || 0) - (a.rating || 0); })[0];
     return '<article class="shelf shelf--' + (i % 3) + '">' +
       '<div class="shelf__art" aria-hidden="true"><span class="shelf__ring"></span><span class="shelf__icon">' + icon(c.icon) + '</span><span class="shelf__num">0' + (i + 1) + '</span></div>' +
       '<div class="shelf__body">' +
@@ -406,7 +406,7 @@
       return '<p class="res-group">' + esc(c.name) + "</p>" + groups[cid].map(function (p) {
         return '<a class="res" role="option" aria-selected="false" href="#picks" data-res="' + p.id + '" data-res-cat="' + p.cat + '">' +
           '<span class="res__thumb">' + icon(c.icon) + "</span>" +
-          '<span><span class="res__name">' + esc(p.name) + '</span><br><span class="res__meta">' + esc(p.seller) + " · " + p.rating.toFixed(1) + "</span></span>" +
+          '<span><span class="res__name">' + esc(p.name) + '</span><br><span class="res__meta">' + esc(p.seller) + " · " + (p.rating != null ? p.rating.toFixed(1) : "–") + "</span></span>" +
           '<span class="res__price">' + money.format(p.priceMin) + "</span></a>";
       }).join("");
     }).join("");
