@@ -233,8 +233,8 @@
 
   WP.openPick = openPick; WP.openSearch = openSearch; WP.openSaved = openSaved;
 
-  /* Arriving with picks.html#pick-p03 (shared link): open that pick. */
-  var m = location.hash.match(/^#pick-(p\d+)/);
+  /* Arriving with picks.html#pick-ikea-markus (shared link): open that pick. */
+  var m = location.hash.match(/^#pick-([\w-]+)/);
   if (m) setTimeout(function () { history.replaceState(null, "", location.pathname + location.search); WP.openPick(m[1]); }, 400);
 })();
 
