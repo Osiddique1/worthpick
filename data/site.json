@@ -91,39 +91,35 @@
     "gifts": {
       "name": "Gift ideas",
       "ids": [
-        "p01",
-        "p03",
-        "p07",
-        "p10",
-        "p14"
+        "nike-air-force-1-07",
+        "puma-speedcat-og",
+        "anker-nano-30w",
+        "ikea-tertial"
       ]
     },
     "office": {
       "name": "Home office",
       "ids": [
-        "p06",
-        "p07",
-        "p05",
-        "p09",
-        "p10"
+        "ikea-markus",
+        "ikea-lack-110",
+        "anker-nano-30w",
+        "redmi-buds-8"
       ]
     },
     "kitchen": {
       "name": "Kitchen and home",
       "ids": [
-        "p08",
-        "p13",
-        "p10",
-        "p07"
+        "ikea-tertial",
+        "ikea-kallax-77",
+        "ikea-lack-110"
       ]
     },
     "training": {
       "name": "Training",
       "ids": [
-        "p11",
-        "p12",
-        "p10",
-        "p04"
+        "nike-pegasus-41",
+        "redmi-buds-8",
+        "puma-speedcat-og"
       ]
     }
   }
