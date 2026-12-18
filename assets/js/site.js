@@ -3,8 +3,9 @@
 (function () {
   "use strict";
 
-  var CATS = window.WP_CATEGORIES || [];
   var PICKS = window.WP_PICKS || [];
+  /* Shelves with no picks yet stay hidden until the first pick is added. */
+  var CATS = (window.WP_CATEGORIES || []).filter(function (c) { return PICKS.some(function (p) { return p.cat === c.id; }); });
   var PAGE_SIZE = 8;
 
   /* ---------- Helpers ---------- */
