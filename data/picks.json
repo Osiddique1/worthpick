@@ -431,6 +431,48 @@
           }
         ]
       }
+    },
+    {
+      "id": "nike-vomero-plus-women",
+      "sample": false,
+      "cat": "fitness",
+      "name": "Nike Vomero Plus women's road running shoe",
+      "seller": "Official brand store",
+      "url": "https://www.nike.com/fr/t/chaussure-de-running-sur-route-nike-vomero-plus-pour-femme-hJ7172Tr",
+      "priceMin": 179.99,
+      "priceMax": 179.99,
+      "deal": null,
+      "returns": "See the store's return policy",
+      "halal": null,
+      "why": "A cushioned ZoomX road running shoe for women, sold on Nike's own store, with free click and collect.",
+      "checked": "2026-12-18",
+      "keywords": "nike vomero plus running shoes femme chaussures course running zapatillas scarpe laufschuhe кроссовки 跑鞋",
+      "details": {
+        "about": "A women's road running shoe from Nike with ZoomX foam, shown on the brand's own store page in 13 colours.",
+        "pros": [
+          "Sold and shipped by the brand's own store",
+          "Free store pickup with click and collect",
+          "Many colours and half sizes available"
+        ],
+        "cons": [
+          "Several sizes were sold out on the day we checked",
+          "Return terms were not read on the product page"
+        ],
+        "specs": [
+          {
+            "label": "Type",
+            "value": "Road running shoe, women's"
+          },
+          {
+            "label": "Foam",
+            "value": "ZoomX"
+          },
+          {
+            "label": "Price on the day",
+            "value": "179,99 EUR"
+          }
+        ]
+      }
     }
   ]
 }
