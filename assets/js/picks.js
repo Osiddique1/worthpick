@@ -1,5 +1,5 @@
 /* GENERATED from data/picks.json and data/site.json by tools/build_picks.py. Edit those files (or use /admin), not this one.
-   SAMPLE DATA: replace each pick with a real, checked one before launch. Amazon: never type prices or ratings by hand. */
+   Amazon: never type prices or ratings by hand. */
 window.WP_CATEGORIES = [
  {
   "id": "watches",
@@ -194,6 +194,22 @@ window.WP_PICKS = [
   "why": "A clamp-on adjustable desk lamp at under 10 euros, with a year to return it.",
   "checked": "2026-11-26",
   "keywords": "desk lamp tertial ikea lampe de bureau lampara escritorio lampada scrivania schreibtischlampe лампа 台灯"
+ },
+ {
+  "id": "nike-vomero-plus-women",
+  "sample": false,
+  "cat": "fitness",
+  "name": "Nike Vomero Plus women's road running shoe",
+  "seller": "Official brand store",
+  "url": "https://www.nike.com/fr/t/chaussure-de-running-sur-route-nike-vomero-plus-pour-femme-hJ7172Tr",
+  "priceMin": 179.99,
+  "priceMax": 179.99,
+  "deal": null,
+  "returns": "See the store's return policy",
+  "halal": null,
+  "why": "A cushioned ZoomX road running shoe for women, sold on Nike's own store, with free click and collect.",
+  "checked": "2026-12-18",
+  "keywords": "nike vomero plus running shoes femme chaussures course running zapatillas scarpe laufschuhe кроссовки 跑鞋"
  }
 ];
 window.WP_DETAILS = {
@@ -357,6 +373,23 @@ window.WP_DETAILS = {
    "Shade": "17 cm wide",
    "Cord": "1.5 m",
    "Clamp opening": "Up to 60 mm"
+  }
+ },
+ "nike-vomero-plus-women": {
+  "about": "A women's road running shoe from Nike with ZoomX foam, shown on the brand's own store page in 13 colours.",
+  "pros": [
+   "Sold and shipped by the brand's own store",
+   "Free store pickup with click and collect",
+   "Many colours and half sizes available"
+  ],
+  "cons": [
+   "Several sizes were sold out on the day we checked",
+   "Return terms were not read on the product page"
+  ],
+  "specs": {
+   "Type": "Road running shoe, women's",
+   "Foam": "ZoomX",
+   "Price on the day": "179,99 EUR"
   }
  }
 };
