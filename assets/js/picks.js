@@ -210,6 +210,44 @@ window.WP_PICKS = [
   "why": "A cushioned ZoomX road running shoe for women, sold on Nike's own store, with free click and collect.",
   "checked": "2026-12-18",
   "keywords": "nike vomero plus running shoes femme chaussures course running zapatillas scarpe laufschuhe кроссовки 跑鞋"
+ },
+ {
+  "id": "ikea-billy-80",
+  "sample": false,
+  "cat": "furniture",
+  "name": "IKEA BILLY bookcase, white, 80x28x202 cm",
+  "seller": "Official brand store",
+  "url": "https://www.ikea.com/fr/fr/p/billy-bibliotheque-blanc-20522046/",
+  "rating": 4.1,
+  "reviews": 66,
+  "ratingSource": "brand store",
+  "priceMin": 59.99,
+  "priceMax": 59.99,
+  "deal": null,
+  "returns": "365-day returns",
+  "halal": null,
+  "why": "A classic tall bookcase with adjustable shelves, easy to fit into a small room and priced low.",
+  "checked": "2026-12-12",
+  "keywords": "bookcase ikea billy bibliotheque estanteria libreria buecherregal книжный шкаф 书柜"
+ },
+ {
+  "id": "ikea-poang-frame",
+  "sample": false,
+  "cat": "furniture",
+  "name": "IKEA POÄNG armchair frame, birch veneer (cushion sold separately)",
+  "seller": "Official brand store",
+  "url": "https://www.ikea.com/fr/fr/p/poaeng-structure-fauteuil-plaque-bouleau-81305807",
+  "rating": 3.9,
+  "reviews": 12,
+  "ratingSource": "brand store",
+  "priceMin": 45,
+  "priceMax": 45,
+  "deal": "Reduced from 65 euros",
+  "returns": "365-day returns",
+  "halal": null,
+  "why": "A bentwood armchair frame at a lowered price. You add the cushion you like.",
+  "checked": "2026-12-12",
+  "keywords": "armchair frame ikea poang fauteuil sillon poltrona sessel кресло 扶手椅"
  }
 ];
 window.WP_DETAILS = {
@@ -390,6 +428,40 @@ window.WP_DETAILS = {
    "Type": "Road running shoe, women's",
    "Foam": "ZoomX",
    "Price on the day": "179,99 EUR"
+  }
+ },
+ "ikea-billy-80": {
+  "about": "A white 80 cm wide bookcase, 202 cm tall, with one fixed shelf and four adjustable shelves.",
+  "pros": [
+   "Each shelf holds up to 30 kg",
+   "Shelves can be moved to fit tall or small items",
+   "A full year to return it"
+  ],
+  "cons": [
+   "Price includes a 3.14 euro eco-part",
+   "Particleboard with a paper finish, not solid wood"
+  ],
+  "specs": {
+   "Size": "80 x 28 x 202 cm",
+   "Shelves": "1 fixed, 4 adjustable",
+   "Article number": "205.220.46"
+  }
+ },
+ "ikea-poang-frame": {
+  "about": "Only the birch-veneer frame. The seat cushion is a separate purchase.",
+  "pros": [
+   "Tested to 110 kg",
+   "Springy bentwood frame",
+   "Lowered price at the time of checking"
+  ],
+  "cons": [
+   "The cushion is not included",
+   "Only 12 customer reviews so far"
+  ],
+  "specs": {
+   "Size": "68 x 82 x 94 cm",
+   "Article number": "813.058.07",
+   "Max load": "110 kg"
   }
  }
 };
