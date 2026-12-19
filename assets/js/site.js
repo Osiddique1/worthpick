@@ -4,6 +4,13 @@
   "use strict";
 
   var PICKS = window.WP_PICKS || [];
+  /* Amazon picks carry no price on purpose (Amazon prices change and must never be typed by hand). */
+  PICKS.forEach(function (p) { if (p.priceMin == null) { p.noPrice = true; p.priceMin = 0; p.priceMax = 0; } });
+  window.WP = window.WP || {};
+  window.WP.priceText = function (p) {
+    if (p.noPrice) return "Price shown on Amazon";
+    return p.priceMin === p.priceMax ? money.format(p.priceMin) : money.format(p.priceMin) + "–" + money.format(p.priceMax);
+  };
   /* Shelves with no picks yet stay hidden until the first pick is added. */
   var CATS = (window.WP_CATEGORIES || []).filter(function (c) { return PICKS.some(function (p) { return p.cat === c.id; }); });
   var PAGE_SIZE = 8;
@@ -133,7 +140,7 @@
     var need = state.need && window.WP_NEEDS && window.WP_NEEDS[state.need];
     var l = PICKS.filter(function (p) {
       return (state.cat === "all" || p.cat === state.cat) &&
-        (state.min == null || p.priceMin >= state.min) && (state.max == null || p.priceMin < state.max) &&
+        ((state.min == null && state.max == null) || (!p.noPrice && (state.min == null || p.priceMin >= state.min) && (state.max == null || p.priceMin < state.max))) &&
         (!need || need.ids.indexOf(p.id) !== -1) &&
         (!state.rating || p.rating >= state.rating) &&
         (!state.sellers || !state.sellers.length || state.sellers.indexOf(p.seller) !== -1) &&
@@ -153,7 +160,10 @@
 
   /* Only https links and images from our own folder are ever written into the page. */
   function safeUrl(u) { return /^https:\/\/[^\s"'<>]+$/.test(u || "") ? u : "#"; }
+  var AMZ_IMG = /^https:\/\/(ws-eu\.amazon-adsystem\.com|m\.media-amazon\.com|images-eu\.ssl-images-amazon\.com)\/[^\s"'<>]+$/;
   function media(p, c) {
+    if (p.amazonImage && AMZ_IMG.test(p.amazonImage))
+      return '<img src="' + esc(p.amazonImage) + '" alt="' + esc(p.name) + '" width="400" height="300" loading="lazy" decoding="async" class="amz-img" referrerpolicy="no-referrer">';
     if (p.image && /^\/?assets\/img\/[\w\/.-]+\.(webp|avif|jpg|jpeg|png)$/i.test(p.image))
       return '<img src="' + esc(p.image) + '" alt="' + esc(p.name) + '" width="400" height="300" loading="lazy" decoding="async">';
     return icon(c.icon);
@@ -176,7 +186,7 @@
         '<p class="card__why">' + esc(p.why) + "</p>" +
         '<p class="card__meta"><span>' + esc(p.returns) + "</span>" +
           (p.halal ? '<span class="card__halal">' + icon("tick") + esc(p.halal) + "</span>" : "") + "</p>" +
-        '<p class="card__price">' + (p.priceMin === p.priceMax ? money.format(p.priceMin) : money.format(p.priceMin) + "–" + money.format(p.priceMax)) + " <small>may change</small></p>" +
+        '<p class="card__price">' + WP.priceText(p) + (p.noPrice ? "" : " <small>may change</small>") + "</p>" +
         '<span class="card__checked">' + icon("tick") + '<span class="lbl">Checked on </span><time datetime="' + p.checked + '">' + checked + "</time></span>" +
         '<a class="btn btn--primary" href="' + esc(safeUrl(p.url)) + '" rel="sponsored noopener" target="_blank" data-offer aria-label="See the offer for ' + esc(p.name) + ' (opens the store in a new tab)">See the offer' + icon("out") + "</a>" +
       "</div></article>";
@@ -213,7 +223,7 @@
   var bento = $("[data-home-bento]");
   if (bento) bento.innerHTML = CATS.map(function (c, i) {
     var n = PICKS.filter(function (p) { return p.cat === c.id; }).length;
-    var from = PICKS.filter(function (p) { return p.cat === c.id; }).reduce(function (m, p) { return Math.min(m, p.priceMin); }, 1e9);
+    var from = PICKS.filter(function (p) { return p.cat === c.id && !p.noPrice; }).reduce(function (m, p) { return Math.min(m, p.priceMin); }, 1e9);
     return '<button class="bento__tile bento__tile--' + i + '" type="button" data-cat="' + c.id + '">' +
       '<span class="bento__icon">' + icon(c.icon) + '</span>' +
       '<span class="bento__name">' + esc(c.name) + '</span>' +
@@ -234,7 +244,7 @@
   var shelves = $("[data-shelves]");
   if (shelves) shelves.innerHTML = CATS.map(function (c, i) {
     var l = inCat(c.id), info = INFO[c.id] || {};
-    var lo = Math.min.apply(null, l.map(function (p) { return p.priceMin; })), hi = Math.max.apply(null, l.map(function (p) { return p.priceMax; }));
+    var lp = l.filter(function (p) { return !p.noPrice; }); if (!lp.length) lp = [{ priceMin: 0, priceMax: 0 }]; var lo = Math.min.apply(null, lp.map(function (p) { return p.priceMin; })), hi = Math.max.apply(null, lp.map(function (p) { return p.priceMax; }));
     var rated = l.filter(function (p) { return p.rating != null; }); var avg = rated.reduce(function (a, p) { return a + p.rating; }, 0) / (rated.length || 1);
     var top = l.slice().sort(function (a, b) { return (b.rating || 0) - (a.rating || 0); })[0];
     return '<article class="shelf shelf--' + (i % 3) + '">' +
@@ -259,7 +269,7 @@
   }
   $$("[data-budget]").forEach(function (el) {
     var r = el.getAttribute("data-budget").split("-").map(Number);
-    var n = PICKS.filter(function (p) { return p.priceMin >= r[0] && p.priceMin < r[1]; }).length;
+    var n = PICKS.filter(function (p) { return !p.noPrice && p.priceMin >= r[0] && p.priceMin < r[1]; }).length;
     el.textContent = n + (n === 1 ? " pick" : " picks");
   });
   var moments = $("[data-moments]");
@@ -408,7 +418,7 @@
         return '<a class="res" role="option" aria-selected="false" href="#picks" data-res="' + p.id + '" data-res-cat="' + p.cat + '">' +
           '<span class="res__thumb">' + icon(c.icon) + "</span>" +
           '<span><span class="res__name">' + esc(p.name) + '</span><br><span class="res__meta">' + esc(p.seller) + " · " + (p.rating != null ? p.rating.toFixed(1) : "–") + "</span></span>" +
-          '<span class="res__price">' + money.format(p.priceMin) + "</span></a>";
+          '<span class="res__price">' + (p.noPrice ? "Amazon" : money.format(p.priceMin)) + "</span></a>";
       }).join("");
     }).join("");
   }

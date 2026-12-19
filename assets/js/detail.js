@@ -42,7 +42,7 @@
         '<p class="pv__seller pv-in">' + esc(p.seller) + ' · ' + esc(c.name) + '</p>' +
         '<h2 class="pv__title pv-in" id="pv-title">' + esc(p.name) + '</h2>' +
         '<p class="pv__rating pv-in"><span class="pv__stars" aria-hidden="true">' + stars(p.rating || 0) + '</span>' + (p.rating != null ? p.rating.toFixed(1) + ' · ' + p.reviews.toLocaleString("en-GB") + ' reviews on the ' + esc(p.ratingSource) : 'No store rating shown yet') + '</p>' +
-        '<p class="pv__price pv-in">' + (p.priceMin === p.priceMax ? WP.money.format(p.priceMin) : WP.money.format(p.priceMin) + '–' + WP.money.format(p.priceMax)) + ' <small>may change</small></p>' +
+        '<p class="pv__price pv-in">' + WP.priceText(p) + (p.noPrice ? '' : ' <small>may change</small>') + '</p>' +
         '<span class="card__checked pv-in">' + icon("tick") + 'Checked on <time datetime="' + p.checked + '">' + checked + '</time></span>' +
         (d.about ? '<p class="pv__about pv-in">' + esc(d.about) + '</p>' : '') +
         '<p class="pv__why pv-in"><strong>Why we picked it:</strong> ' + esc(p.why) + '</p>' +
@@ -56,7 +56,7 @@
         '</div>' +
         '<p class="pv__note pv-in">Affiliate link: we may earn a small commission at no extra cost to you.</p>' +
         (related.length ? '<div class="pv__related pv-in"><h3>More ' + esc(c.name.toLowerCase()) + '</h3><div>' + related.map(function (r) {
-          return '<button type="button" class="pv__rel" data-pick-open="' + r.id + '">' + icon(c.icon) + '<span>' + esc(r.name) + '<small>' + WP.money.format(r.priceMin) + '</small></span></button>';
+          return '<button type="button" class="pv__rel" data-pick-open="' + r.id + '">' + icon(c.icon) + '<span>' + esc(r.name) + '<small>' + (r.noPrice ? 'Amazon' : WP.money.format(r.priceMin)) + '</small></span></button>';
         }).join("") + '</div></div>' : '') +
       '</div>';
   }
@@ -155,7 +155,7 @@
     if (!list.length) { sRes.innerHTML = '<p class="sp__empty">No picks for “' + esc(q) + '” yet. <a href="comments.html">Suggest it</a></p>'; return; }
     sRes.innerHTML = '<p class="sp__head">' + head + '</p>' + list.slice(0, 8).map(function (p) {
       var c = WP.catOf(p.cat);
-      return '<button type="button" class="sp__item" role="option" data-pick-open="' + p.id + '"><span class="sp__thumb">' + icon(c.icon) + '</span><span class="sp__text"><strong>' + esc(p.name) + '</strong><small>' + esc(c.name) + ' · ' + esc(p.seller) + ' · ★ ' + (p.rating != null ? p.rating.toFixed(1) : "–") + '</small></span><span class="sp__price">' + WP.money.format(p.priceMin) + '</span></button>';
+      return '<button type="button" class="sp__item" role="option" data-pick-open="' + p.id + '"><span class="sp__thumb">' + icon(c.icon) + '</span><span class="sp__text"><strong>' + esc(p.name) + '</strong><small>' + esc(c.name) + ' · ' + esc(p.seller) + ' · ★ ' + (p.rating != null ? p.rating.toFixed(1) : "–") + '</small></span><span class="sp__price">' + (p.noPrice ? 'Amazon' : WP.money.format(p.priceMin)) + '</span></button>';
     }).join("");
   }
   function openSearch() {
@@ -197,7 +197,7 @@
     if (!ids.length) { svList.innerHTML = '<div class="sv__empty">' + icon("heart") + '<p><strong>No saved picks yet</strong></p><p>Tap the heart on any pick to keep it here.</p><a class="btn btn--primary" href="picks.html">Browse our picks</a></div>'; return; }
     svList.innerHTML = ids.map(byId).filter(Boolean).map(function (p) {
       var c = WP.catOf(p.cat);
-      return '<div class="sv__item"><button type="button" class="sv__open" data-pick-open="' + p.id + '"><span class="sp__thumb">' + icon(c.icon) + '</span><span class="sp__text"><strong>' + esc(p.name) + '</strong><small>' + (p.priceMin === p.priceMax ? WP.money.format(p.priceMin) : WP.money.format(p.priceMin) + '–' + WP.money.format(p.priceMax)) + ' · ★ ' + (p.rating != null ? p.rating.toFixed(1) : "–") + '</small></span></button>' +
+      return '<div class="sv__item"><button type="button" class="sv__open" data-pick-open="' + p.id + '"><span class="sp__thumb">' + icon(c.icon) + '</span><span class="sp__text"><strong>' + esc(p.name) + '</strong><small>' + WP.priceText(p) + ' · ★ ' + (p.rating != null ? p.rating.toFixed(1) : "–") + '</small></span></button>' +
         '<button type="button" class="icon-btn sv__remove" data-unsave="' + p.id + '" aria-label="Remove ' + esc(p.name) + '">' + icon("x") + '</button></div>';
     }).join("") + '<a class="btn btn--secondary sv__all" href="picks.html">See all picks</a>';
   }
@@ -302,13 +302,13 @@
   function openCompare() {
     var ps = chosen.map(byId).filter(Boolean); if (ps.length < 2) return;
     var best = function (f, hi) { var v = ps.map(f); var m = hi ? Math.max.apply(null, v) : Math.min.apply(null, v); return function (p) { return f(p) === m; }; };
-    var cheap = best(function (p) { return p.priceMin; }, false), top = best(function (p) { return p.rating || 0; }, true), most = best(function (p) { return p.reviews || 0; }, true);
+    var cheap = best(function (p) { return p.noPrice ? 1e12 : p.priceMin; }, false), top = best(function (p) { return p.rating || 0; }, true), most = best(function (p) { return p.reviews || 0; }, true);
     var keys = []; ps.forEach(function (p) { Object.keys((DETAILS[p.id] || {}).specs || {}).forEach(function (k) { if (keys.indexOf(k) === -1) keys.push(k); }); });
     var row = function (label, f) { return '<tr><th scope="row">' + label + '</th>' + ps.map(function (p) { return '<td>' + f(p) + '</td>'; }).join("") + '</tr>'; };
     modal.innerHTML = '<div class="cmp__scrim" data-cmp-close></div><div class="cmp__box" role="dialog" aria-modal="true" aria-label="Compare picks">' +
       '<div class="cmp__top"><h2>Compare picks</h2><button class="icon-btn" type="button" data-cmp-close aria-label="Close">' + icon("x") + '</button></div>' +
       '<div class="cmp__scroll"><table class="cmp__table"><thead><tr><th></th>' + ps.map(function (p) { return '<th scope="col"><span class="cmp__icon">' + icon(WP.catOf(p.cat).icon) + '</span>' + esc(p.name) + '</th>'; }).join("") + '</tr></thead><tbody>' +
-      row("Price", function (p) { return (p.priceMin === p.priceMax ? WP.money.format(p.priceMin) : WP.money.format(p.priceMin) + '–' + WP.money.format(p.priceMax)) + (cheap(p) ? ' <em class="cmp__win">Lowest</em>' : ''); }) +
+      row("Price", function (p) { return WP.priceText(p) + (cheap(p) ? ' <em class="cmp__win">Lowest</em>' : ''); }) +
       row("Rating", function (p) { return '★ ' + (p.rating != null ? p.rating.toFixed(1) : "–") + (top(p) ? ' <em class="cmp__win">Best rated</em>' : ''); }) +
       row("Reviews", function (p) { return (p.reviews != null ? p.reviews.toLocaleString("en-GB") : "–") + (most(p) ? ' <em class="cmp__win">Most</em>' : ''); }) +
       row("Seller", function (p) { return esc(p.seller); }) +
