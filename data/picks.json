@@ -591,7 +591,8 @@
             "value": "B000KKLXDS"
           }
         ]
-      }
+      },
+      "image": "assets/img/products/bag.svg"
     },
     {
       "id": "amythe-college-backpack",
@@ -620,7 +621,8 @@
             "value": "B0G4M7WV9B"
           }
         ]
-      }
+      },
+      "image": "assets/img/products/backpack.svg"
     },
     {
       "id": "yiclick-exfoliating-washcloths",
@@ -649,7 +651,8 @@
             "value": "B0CS61SDSV"
           }
         ]
-      }
+      },
+      "image": "assets/img/products/washcloth.svg"
     },
     {
       "id": "shark-cryoglow",
@@ -678,7 +681,8 @@
             "value": "B0FN4T23Q5"
           }
         ]
-      }
+      },
+      "image": "assets/img/products/device.svg"
     }
   ]
 }
