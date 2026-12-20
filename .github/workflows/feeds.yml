@@ -1,0 +1,42 @@
+# Every day: refreshes products from affiliate-network feeds and (when keys exist) Amazon photos.
+# Needs secrets (Settings > Secrets and variables > Actions): FEED_UGREEN, FEED_BASEUS, FEED_SIHOO,
+# FEED_HBADA, FEED_DREAME, FEED_ANKER (feed links) and AMAZON_ACCESS_KEY, AMAZON_SECRET_KEY. Any that are
+# missing are skipped. Run it by hand from the Actions tab with "Run workflow".
+name: Import products
+on:
+  schedule:
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Affiliate feeds
+        run: python tools/import_feed.py
+        env:
+          FEED_UGREEN: ${{ secrets.FEED_UGREEN }}
+          FEED_BASEUS: ${{ secrets.FEED_BASEUS }}
+          FEED_SIHOO: ${{ secrets.FEED_SIHOO }}
+          FEED_HBADA: ${{ secrets.FEED_HBADA }}
+          FEED_DREAME: ${{ secrets.FEED_DREAME }}
+          FEED_ANKER: ${{ secrets.FEED_ANKER }}
+      - name: Amazon photos
+        run: python tools/import_amazon.py
+        env:
+          AMAZON_ACCESS_KEY: ${{ secrets.AMAZON_ACCESS_KEY }}
+          AMAZON_SECRET_KEY: ${{ secrets.AMAZON_SECRET_KEY }}
+      - run: python tools/build_picks.py
+      - run: python tools/check_site.py
+      - name: Commit changes
+        run: |
+          git config user.name "worthpick-bot"
+          git config user.email "worthpick-bot@users.noreply.github.com"
+          git add data assets
+          git diff --cached --quiet || git commit -m "Daily product import"
+          git push
