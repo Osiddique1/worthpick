@@ -164,7 +164,7 @@
   function media(p, c) {
     if (p.amazonImage && AMZ_IMG.test(p.amazonImage))
       return '<img src="' + esc(p.amazonImage) + '" alt="' + esc(p.name) + '" width="400" height="300" loading="lazy" decoding="async" class="amz-img" referrerpolicy="no-referrer">';
-    if (p.image && /^\/?assets\/img\/[\w\/.-]+\.(webp|avif|jpg|jpeg|png)$/i.test(p.image))
+    if (p.image && /^\/?assets\/img\/[\w\/.-]+\.(webp|avif|jpg|jpeg|png|svg)$/i.test(p.image))
       return '<img src="' + esc(p.image) + '" alt="' + esc(p.name) + '" width="400" height="300" loading="lazy" decoding="async">';
     return icon(c.icon);
   }
