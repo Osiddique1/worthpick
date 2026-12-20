@@ -1,0 +1,10 @@
+{
+  "_help": "Amazon products to keep up to date automatically once Amazon gives you product API access (after your first qualifying sales). Add one line per product: its Amazon code (ASIN, the 10 characters after /dp/ in the address), the shelf (cat), and an id. Products already on the site are only updated with their official photo and title.",
+  "tag": "worthpick0c-21",
+  "items": [
+    { "asin": "B000KKLXDS", "id": "eastpak-one-bag",                "cat": "clothing" },
+    { "asin": "B0G4M7WV9B", "id": "amythe-college-backpack",        "cat": "clothing" },
+    { "asin": "B0CS61SDSV", "id": "yiclick-exfoliating-washcloths", "cat": "home" },
+    { "asin": "B0FN4T23Q5", "id": "shark-cryoglow",                 "cat": "useful" }
+  ]
+}

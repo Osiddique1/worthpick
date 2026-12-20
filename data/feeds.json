@@ -1,0 +1,11 @@
+{
+  "_help": "Each feed needs a secret on GitHub (Settings > Secrets and variables > Actions) holding the feed link from the affiliate network. Feeds with no secret are skipped. 'cat' is the shelf. 'include' keeps only products whose name contains one of the words (empty = all). 'max_new' limits how many new products are added per daily run. 'max_total' limits how many products this feed may keep on the site.",
+  "feeds": [
+    { "name": "ugreen",  "secret": "FEED_UGREEN",  "merchant": "UGREEN",  "cat": "useful",    "format": "csv", "include": ["chargeur", "charger", "câble", "cable", "batterie", "power bank"], "max_new": 3, "max_total": 12 },
+    { "name": "baseus",  "secret": "FEED_BASEUS",  "merchant": "Baseus",  "cat": "useful",    "format": "csv", "include": ["chargeur", "charger", "câble", "cable", "écouteurs", "earbuds"], "max_new": 3, "max_total": 12 },
+    { "name": "sihoo",   "secret": "FEED_SIHOO",   "merchant": "Sihoo",   "cat": "furniture", "format": "csv", "include": ["chaise", "chair", "bureau", "desk"], "max_new": 3, "max_total": 10 },
+    { "name": "hbada",   "secret": "FEED_HBADA",   "merchant": "HBADA",   "cat": "furniture", "format": "csv", "include": ["chaise", "chair", "bureau", "desk"], "max_new": 3, "max_total": 10 },
+    { "name": "dreame",  "secret": "FEED_DREAME",  "merchant": "Dreame",  "cat": "home",      "format": "csv", "include": ["robot", "aspirateur", "vacuum"], "max_new": 2, "max_total": 8 },
+    { "name": "anker",   "secret": "FEED_ANKER",   "merchant": "Anker",   "cat": "useful",    "format": "csv", "include": ["chargeur", "charger", "batterie", "power bank", "câble", "cable"], "max_new": 3, "max_total": 12 }
+  ]
+}
