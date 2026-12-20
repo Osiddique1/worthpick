@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Illustration of a backpack"><rect width="400" height="300" fill="none"/>
+<ellipse cx="200" cy="276" rx="105" ry="9" fill="#131417" opacity=".12"/>
+<path d="M170 62c0-22 60-22 60 0" fill="none" stroke="#131417" stroke-width="12" stroke-linecap="round"/>
+<rect x="110" y="60" width="180" height="212" rx="52" fill="#131417"/>
+<rect x="132" y="150" width="136" height="100" rx="24" fill="#FF5A1F"/>
+<path d="M142 168h116" stroke="#EEF0F2" stroke-width="6" stroke-linecap="round"/><circle cx="262" cy="168" r="7" fill="#EEF0F2"/>
+<rect x="156" y="190" width="88" height="40" rx="12" fill="none" stroke="#EEF0F2" stroke-width="5" opacity=".75"/>
+<path d="M110 120c-34 4-34 100 0 112M290 120c34 4 34 100 0 112" fill="none" stroke="#FF5A1F" stroke-width="10" stroke-linecap="round"/>
+</svg>
