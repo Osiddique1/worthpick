@@ -512,7 +512,7 @@
   }
 
   /* ---------- Social media links: put the real profile addresses here once the accounts exist ---------- */
-  var SOCIAL = { instagram: "", tiktok: "", youtube: "", pinterest: "" };
+  var SOCIAL = { instagram: "https://www.instagram.com/theworthpick.official/", tiktok: "https://www.tiktok.com/@theworthpick.official", youtube: "https://www.youtube.com/@theworthpick.official", pinterest: "" };
   var SOCIAL_NAMES = { instagram: "Instagram", tiktok: "TikTok", youtube: "YouTube", pinterest: "Pinterest" };
   $$("[data-social]").forEach(function (a) {
     var url = SOCIAL[a.getAttribute("data-social")];
