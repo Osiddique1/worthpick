@@ -248,74 +248,6 @@ window.WP_PICKS = [
   "why": "A bentwood armchair frame at a lowered price. You add the cushion you like.",
   "checked": "2026-12-12",
   "keywords": "armchair frame ikea poang fauteuil sillon poltrona sessel кресло 扶手椅"
- },
- {
-  "id": "eastpak-one-bag",
-  "sample": false,
-  "cat": "clothing",
-  "name": "EASTPAK ONE shoulder bag",
-  "seller": "Amazon",
-  "url": "https://www.amazon.fr/dp/B000KKLXDS?tag=worthpick0c-21",
-  "amazonImage": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B000KKLXDS&Format=_SL250_&ID=AsinImage&MarketPlace=FR&ServiceVersion=20070822&WS=1&tag=worthpick0c-21&language=en_GB",
-  "priceMin": null,
-  "priceMax": null,
-  "deal": null,
-  "returns": "See Amazon's return policy",
-  "halal": null,
-  "why": "A small Eastpak shoulder bag from a well-known bag brand.",
-  "checked": "2026-12-20",
-  "keywords": "bag eastpak shoulder sac bandouliere bolso umhaengetasche borsa сумка 包"
- },
- {
-  "id": "amythe-college-backpack",
-  "sample": false,
-  "cat": "clothing",
-  "name": "Amythe lightweight college backpack for boys",
-  "seller": "Amazon",
-  "url": "https://www.amazon.fr/dp/B0G4M7WV9B?tag=worthpick0c-21",
-  "amazonImage": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0G4M7WV9B&Format=_SL250_&ID=AsinImage&MarketPlace=FR&ServiceVersion=20070822&WS=1&tag=worthpick0c-21&language=en_GB",
-  "priceMin": null,
-  "priceMax": null,
-  "deal": null,
-  "returns": "See Amazon's return policy",
-  "halal": null,
-  "why": "A lightweight backpack for school or college.",
-  "checked": "2026-12-20",
-  "keywords": "backpack school college sac a dos mochila rucksack zaino рюкзак 背包"
- },
- {
-  "id": "yiclick-exfoliating-washcloths",
-  "sample": false,
-  "cat": "home",
-  "name": "Yiclick Japanese exfoliating washcloths",
-  "seller": "Amazon",
-  "url": "https://www.amazon.fr/dp/B0CS61SDSV?tag=worthpick0c-21",
-  "amazonImage": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0CS61SDSV&Format=_SL250_&ID=AsinImage&MarketPlace=FR&ServiceVersion=20070822&WS=1&tag=worthpick0c-21&language=en_GB",
-  "priceMin": null,
-  "priceMax": null,
-  "deal": null,
-  "returns": "See Amazon's return policy",
-  "halal": null,
-  "why": "Exfoliating washcloths for the shower or bath.",
-  "checked": "2026-12-20",
-  "keywords": "washcloth exfoliating shower bath gant gommage manopla waschlappen спонж 搓澡巾"
- },
- {
-  "id": "shark-cryoglow",
-  "sample": false,
-  "cat": "useful",
-  "name": "Shark CryoGlow",
-  "seller": "Amazon",
-  "url": "https://www.amazon.fr/dp/B0FN4T23Q5?tag=worthpick0c-21",
-  "amazonImage": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0FN4T23Q5&Format=_SL250_&ID=AsinImage&MarketPlace=FR&ServiceVersion=20070822&WS=1&tag=worthpick0c-21&language=en_GB",
-  "priceMin": null,
-  "priceMax": null,
-  "deal": null,
-  "returns": "See Amazon's return policy",
-  "halal": null,
-  "why": "A personal-care device from Shark, a brand known for home appliances.",
-  "checked": "2026-12-20",
-  "keywords": "shark cryoglow infrared beauty soin cuidado pflege cura уход 护理"
  }
 ];
 window.WP_DETAILS = {
@@ -530,46 +462,6 @@ window.WP_DETAILS = {
    "Size": "68 x 82 x 94 cm",
    "Article number": "813.058.07",
    "Max load": "110 kg"
-  }
- },
- "eastpak-one-bag": {
-  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
-  "pros": [],
-  "cons": [
-   "Price and stock change, so check them on Amazon"
-  ],
-  "specs": {
-   "Amazon code (ASIN)": "B000KKLXDS"
-  }
- },
- "amythe-college-backpack": {
-  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
-  "pros": [],
-  "cons": [
-   "Price and stock change, so check them on Amazon"
-  ],
-  "specs": {
-   "Amazon code (ASIN)": "B0G4M7WV9B"
-  }
- },
- "yiclick-exfoliating-washcloths": {
-  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
-  "pros": [],
-  "cons": [
-   "Price and stock change, so check them on Amazon"
-  ],
-  "specs": {
-   "Amazon code (ASIN)": "B0CS61SDSV"
-  }
- },
- "shark-cryoglow": {
-  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
-  "pros": [],
-  "cons": [
-   "Price and stock change, so check them on Amazon"
-  ],
-  "specs": {
-   "Amazon code (ASIN)": "B0FN4T23Q5"
   }
  }
 };
