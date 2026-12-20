@@ -263,7 +263,8 @@ window.WP_PICKS = [
   "halal": null,
   "why": "A small Eastpak shoulder bag from a well-known bag brand.",
   "checked": "2026-12-20",
-  "keywords": "bag eastpak shoulder sac bandouliere bolso umhaengetasche borsa сумка 包"
+  "keywords": "bag eastpak shoulder sac bandouliere bolso umhaengetasche borsa сумка 包",
+  "image": "assets/img/products/bag.svg"
  },
  {
   "id": "amythe-college-backpack",
@@ -279,7 +280,8 @@ window.WP_PICKS = [
   "halal": null,
   "why": "A lightweight backpack for school or college.",
   "checked": "2026-12-20",
-  "keywords": "backpack school college sac a dos mochila rucksack zaino рюкзак 背包"
+  "keywords": "backpack school college sac a dos mochila rucksack zaino рюкзак 背包",
+  "image": "assets/img/products/backpack.svg"
  },
  {
   "id": "yiclick-exfoliating-washcloths",
@@ -295,7 +297,8 @@ window.WP_PICKS = [
   "halal": null,
   "why": "Exfoliating washcloths for the shower or bath.",
   "checked": "2026-12-20",
-  "keywords": "washcloth exfoliating shower bath gant gommage manopla waschlappen спонж 搓澡巾"
+  "keywords": "washcloth exfoliating shower bath gant gommage manopla waschlappen спонж 搓澡巾",
+  "image": "assets/img/products/washcloth.svg"
  },
  {
   "id": "shark-cryoglow",
@@ -311,7 +314,8 @@ window.WP_PICKS = [
   "halal": null,
   "why": "A personal-care device from Shark, a brand known for home appliances.",
   "checked": "2026-12-20",
-  "keywords": "shark cryoglow infrared beauty soin cuidado pflege cura уход 护理"
+  "keywords": "shark cryoglow infrared beauty soin cuidado pflege cura уход 护理",
+  "image": "assets/img/products/device.svg"
  }
 ];
 window.WP_DETAILS = {
