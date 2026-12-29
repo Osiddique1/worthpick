@@ -316,6 +316,198 @@ window.WP_PICKS = [
   "checked": "2026-12-20",
   "keywords": "shark cryoglow infrared beauty soin cuidado pflege cura уход 护理",
   "image": "assets/img/products/device.svg"
+ },
+ {
+  "id": "casio-collection-b000gayq0",
+  "sample": false,
+  "cat": "watches",
+  "name": "Casio Collection men's watch (ref. B000GAYQJ0)",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B000GAYQJ0?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "A well-known Casio Collection men's watch with a very large number of customer reviews.",
+  "checked": "2026-12-29",
+  "keywords": "casio montre homme watch reloj uhr orologio часы 手表"
+ },
+ {
+  "id": "casio-collection-b0039ut5jk",
+  "sample": false,
+  "cat": "watches",
+  "name": "Casio Collection men's watch (ref. B0039UT5JK)",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B0039UT5JK?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "A Casio Collection men's watch that is highly rated by customers on Amazon.fr.",
+  "checked": "2026-12-29",
+  "keywords": "casio montre homme watch reloj uhr orologio часы 手表"
+ },
+ {
+  "id": "amazon-essentials-fleece-hoodie",
+  "sample": false,
+  "cat": "clothing",
+  "name": "Amazon Essentials classic-fit fleece hoodie",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B075JNL9T3?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "A plain everyday brushed-fleece hoodie, also offered in plus sizes.",
+  "checked": "2026-12-29",
+  "keywords": "hoodie sweat capuche mens homme sudadera kapuzenpullover felpa худи 连帽衫"
+ },
+ {
+  "id": "jack-jones-relaxed-hoodie",
+  "sample": false,
+  "cat": "clothing",
+  "name": "JACK & JONES relaxed-fit cotton hoodie",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B0BHXKPHTJ?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "A relaxed-cut cotton hoodie from a well-known menswear brand.",
+  "checked": "2026-12-29",
+  "keywords": "hoodie sweat capuche jack jones homme sudadera kapuzenpullover felpa худи 连帽衫"
+ },
+ {
+  "id": "songmics-ergonomic-office-chair",
+  "sample": false,
+  "cat": "furniture",
+  "name": "SONGMICS ergonomic office chair",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B08NSK952L?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "A height-adjustable ergonomic office chair with a fabric seat and a sturdy base.",
+  "checked": "2026-12-29",
+  "keywords": "chaise bureau office chair silla stuhl sedia кресло 办公椅 songmics"
+ },
+ {
+  "id": "songmics-gaming-style-chair",
+  "sample": false,
+  "cat": "furniture",
+  "name": "SONGMICS ergonomic chair with headrest",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B07BQQ37QV?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "An office chair with an adjustable headrest and foldable armrests for long desk sessions.",
+  "checked": "2026-12-29",
+  "keywords": "chaise bureau gamer chair silla stuhl sedia кресло 办公椅 songmics"
+ },
+ {
+  "id": "philips-daily-kettle-17l",
+  "sample": false,
+  "cat": "home",
+  "name": "Philips Daily electric kettle 1.7 L",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B075FC8ZJ3?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "A stainless-steel kettle with fast boil, a limescale filter and a spring-loaded lid.",
+  "checked": "2026-12-29",
+  "keywords": "bouilloire kettle hervidor wasserkocher bollitore чайник 水壶 philips"
+ },
+ {
+  "id": "russell-hobbs-victory-kettle-1l",
+  "sample": false,
+  "cat": "home",
+  "name": "Russell Hobbs Victory kettle 1 L",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B07G8PJ19P?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "A compact stainless-steel kettle with cup markings, suited to one or two people.",
+  "checked": "2026-12-29",
+  "keywords": "bouilloire kettle hervidor wasserkocher bollitore чайник 水壶 russell hobbs"
+ },
+ {
+  "id": "anker-power-bank-20000-87w",
+  "sample": false,
+  "cat": "useful",
+  "name": "Anker power bank 20,000 mAh 87 W",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B0CXDXP8VR?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "A power bank with a built-in USB-C cable that can charge three devices at once.",
+  "checked": "2026-12-29",
+  "keywords": "batterie externe power bank cargador powerbank anker 充电宝 повербанк"
+ },
+ {
+  "id": "anker-zolo-power-bank-30w",
+  "sample": false,
+  "cat": "useful",
+  "name": "Anker Zolo power bank 20,000 mAh 30 W",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B0CZ9LH53B?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "A simpler 30 W power bank with a built-in USB-C cable for phone and tablet.",
+  "checked": "2026-12-29",
+  "keywords": "batterie externe power bank cargador powerbank anker zolo 充电宝 повербанк"
+ },
+ {
+  "id": "songmics-adjustable-dumbbells-20kg",
+  "sample": false,
+  "cat": "fitness",
+  "name": "SONGMICS adjustable dumbbell set 20 kg",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B07GSVQGKF?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "A compact adjustable dumbbell set, two 10 kg dumbbells or one 20 kg bar, for training at home.",
+  "checked": "2026-12-29",
+  "keywords": "halteres dumbbell mancuernas hanteln manubri гантели 哑铃 songmics"
+ },
+ {
+  "id": "artsport-dumbbell-set-40kg",
+  "sample": false,
+  "cat": "fitness",
+  "name": "ArtSport dumbbell set 20/30/40 kg",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B09BCLTHQ4?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "A heavier adjustable dumbbell set with 12 plates and star collars for progressing over time.",
+  "checked": "2026-12-29",
+  "keywords": "halteres dumbbell mancuernas hanteln manubri гантели 哑铃 artsport"
  }
 ];
 window.WP_DETAILS = {
@@ -570,6 +762,150 @@ window.WP_DETAILS = {
   ],
   "specs": {
    "Amazon code (ASIN)": "B0FN4T23Q5"
+  }
+ },
+ "casio-collection-b000gayq0": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "Exact model name is not clear from the listing: check it on Amazon",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "Casio",
+   "Amazon code (ASIN)": "B000GAYQJ0"
+  }
+ },
+ "casio-collection-b0039ut5jk": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "Exact model name is not clear from the listing: check it on Amazon",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "Casio",
+   "Amazon code (ASIN)": "B0039UT5JK"
+  }
+ },
+ "amazon-essentials-fleece-hoodie": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "Basic style, no standout design",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "Amazon Essentials",
+   "Amazon code (ASIN)": "B075JNL9T3"
+  }
+ },
+ "jack-jones-relaxed-hoodie": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "Fewer customer reviews than the most popular hoodies",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "JACK & JONES",
+   "Amazon code (ASIN)": "B0BHXKPHTJ"
+  }
+ },
+ "songmics-ergonomic-office-chair": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "Fabric seat, no headrest",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "SONGMICS",
+   "Amazon code (ASIN)": "B08NSK952L"
+  }
+ },
+ "songmics-gaming-style-chair": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "The gaming look will not suit every room",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "SONGMICS",
+   "Amazon code (ASIN)": "B07BQQ37QV"
+  }
+ },
+ "philips-daily-kettle-17l": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "Large 1.7 L size is more than one cup needs",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "Philips",
+   "Amazon code (ASIN)": "B075FC8ZJ3"
+  }
+ },
+ "russell-hobbs-victory-kettle-1l": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "Small 1 L capacity",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "Russell Hobbs",
+   "Amazon code (ASIN)": "B07G8PJ19P"
+  }
+ },
+ "anker-power-bank-20000-87w": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "More power than a phone-only user needs",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "Anker",
+   "Amazon code (ASIN)": "B0CXDXP8VR"
+  }
+ },
+ "anker-zolo-power-bank-30w": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "30 W will not power a large laptop",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "Anker",
+   "Amazon code (ASIN)": "B0CZ9LH53B"
+  }
+ },
+ "songmics-adjustable-dumbbells-20kg": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "Plastic-coated plates, limited to a 20 kg set",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "SONGMICS",
+   "Amazon code (ASIN)": "B07GSVQGKF"
+  }
+ },
+ "artsport-dumbbell-set-40kg": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "Heavy to store and move",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "ArtSport",
+   "Amazon code (ASIN)": "B09BCLTHQ4"
   }
  }
 };
