@@ -508,6 +508,390 @@ window.WP_PICKS = [
   "why": "A heavier adjustable dumbbell set with 12 plates and star collars for progressing over time.",
   "checked": "2026-12-29",
   "keywords": "halteres dumbbell mancuernas hanteln manubri гантели 哑铃 artsport"
+ },
+ {
+  "id": "casio-collection-a168wa-b000lakyw8",
+  "sample": false,
+  "cat": "watches",
+  "name": "Casio Collection A168WA digital watch (unisex)",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B000LAKYW8?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "A classic Casio digital watch, model A168WA, with a very large review base.",
+  "checked": "2026-12-31",
+  "keywords": "casio casio collection a168wa digital watch (unisex)"
+ },
+ {
+  "id": "timex-wristwatch-unisex-b004vr9hp2",
+  "sample": false,
+  "cat": "watches",
+  "name": "Timex wristwatch, unisex",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B004VR9HP2?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "A well-known brand with a steady 4.4 rating across a large number of reviews.",
+  "checked": "2026-12-31",
+  "keywords": "timex timex wristwatch, unisex"
+ },
+ {
+  "id": "columbia-powder-lite-ii-jacke-b0cn3t7bkp",
+  "sample": false,
+  "cat": "clothing",
+  "name": "Columbia Powder Lite II jacket (men)",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B0CN3T7BKP?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "A well-reviewed light puffer-style jacket (listed as a doudoune) from a known outdoor brand.",
+  "checked": "2026-12-31",
+  "keywords": "columbia columbia powder lite ii jacket (men)"
+ },
+ {
+  "id": "amazon-essentials-cotton-swea-b079r8jp4z",
+  "sample": false,
+  "cat": "clothing",
+  "name": "Amazon Essentials 100% cotton crew-neck sweater (men)",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B079R8JP4Z?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "A plain long-sleeve cotton sweater with a very large review base, also in large sizes.",
+  "checked": "2026-12-31",
+  "keywords": "amazon essentials amazon essentials 100% cotton crew-neck sweater (men)"
+ },
+ {
+  "id": "vasagle-5-tier-bookcase-b08nwq6tql",
+  "sample": false,
+  "cat": "furniture",
+  "name": "VASAGLE 5-tier bookcase, 39.6 x 30 x 154 cm",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B08NWQ6TQL?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "A narrow steel-frame bookcase with an anti-tip kit, holds up to 50 kg in total.",
+  "checked": "2026-12-31",
+  "keywords": "vasagle vasagle 5-tier bookcase, 39.6 x 30 x 154 cm"
+ },
+ {
+  "id": "idmarket-utah-bedside-tables-b0d8bzrpw4",
+  "sample": false,
+  "cat": "furniture",
+  "name": "IDMarket Utah set of 2 bedside tables, 1 drawer and 1 niche",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B0D8BZRPW4?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "Two small industrial-style bedside tables, each with a drawer and an open niche.",
+  "checked": "2026-12-31",
+  "keywords": "idmarket idmarket utah set of 2 bedside tables, 1 drawer and 1 niche"
+ },
+ {
+  "id": "iris-ohyama-storage-boxes-b0dbwtfzkb",
+  "sample": false,
+  "cat": "home",
+  "name": "Iris Ohyama set of 3 storage boxes with lids, 100 L",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B0DBWTFZKB?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "Sturdy stackable BPA-free boxes with rigid lids, sold as a set of three.",
+  "checked": "2026-12-31",
+  "keywords": "iris ohyama iris ohyama set of 3 storage boxes with lids, 100 l"
+ },
+ {
+  "id": "upxnbor-touch-bedside-lamp-b0f946yhsz",
+  "sample": false,
+  "cat": "home",
+  "name": "UPXNBOR touch bedside lamp with USB-A and USB-C ports",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B0F946YHSZ?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "A touch lamp with three brightness levels, USB ports and a dimmable bulb included.",
+  "checked": "2026-12-31",
+  "keywords": "upxnbor upxnbor touch bedside lamp with usb-a and usb-c ports"
+ },
+ {
+  "id": "ugreen-nexode-65w-charger-b091brjsrn",
+  "sample": false,
+  "cat": "useful",
+  "name": "UGREEN Nexode 65W 3-port GaN USB-C charger, black",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B091BRJSRN?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "A compact 65 W wall charger that can charge up to three devices at once.",
+  "checked": "2026-12-31",
+  "keywords": "ugreen ugreen nexode 65w 3-port gan usb-c charger, black"
+ },
+ {
+  "id": "belkin-6-socket-surge-protect-b00nlyv6eq",
+  "sample": false,
+  "cat": "useful",
+  "name": "Belkin 6-socket surge protector, 650 J, 2 m cord, 2 USB",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B00NLYV6EQ?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "A six-socket surge-protector strip with two USB ports, 24-month manufacturer warranty.",
+  "checked": "2026-12-31",
+  "keywords": "belkin belkin 6-socket surge protector, 650 j, 2 m cord, 2 usb"
+ },
+ {
+  "id": "proiron-exercise-mat-183x66-b07bkqrwht",
+  "sample": false,
+  "cat": "fitness",
+  "name": "PROIRON non-slip exercise mat, 183 x 66 cm, 10 mm",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B07BKQRWHT?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "A thick non-slip NBR foam mat for yoga, pilates and floor exercises.",
+  "checked": "2026-12-31",
+  "keywords": "proiron proiron non-slip exercise mat, 183 x 66 cm, 10 mm"
+ },
+ {
+  "id": "suright-fabric-resistance-ban-b09n3sxy4c",
+  "sample": false,
+  "cat": "fitness",
+  "name": "Suright fabric resistance bands, 3 levels",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B09N3SXY4C?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "Three wide fabric bands in three resistance levels, with a carry bag.",
+  "checked": "2026-12-31",
+  "keywords": "suright suright fabric resistance bands, 3 levels"
+ },
+ {
+  "id": "casio-collection-la670wea-b007unav6i",
+  "sample": false,
+  "cat": "watches",
+  "name": "Casio Collection LA670WEA unisex digital watch",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B007UNAV6I?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "A slim, plain Casio that suits most wrists, backed by a large review base.",
+  "checked": "2026-12-31",
+  "keywords": "casio casio collection la670wea unisex digital watch"
+ },
+ {
+  "id": "casio-womens-digital-steel-wa-b0788bzy95",
+  "sample": false,
+  "cat": "watches",
+  "name": "Casio women's digital quartz watch, stainless steel bracelet",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B0788BZY95?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "A women's digital Casio on a solid stainless steel bracelet.",
+  "checked": "2026-12-31",
+  "keywords": "casio casio women's digital quartz watch, stainless steel bracelet"
+ },
+ {
+  "id": "jack-jones-short-chino-b07jqb8xl6",
+  "sample": false,
+  "cat": "clothing",
+  "name": "JACK & JONES Male Short Chino, regular fit, recycled cotton",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B07JQB8XL6?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "Regular-fit chino shorts in recycled cotton, sold by Amazon.",
+  "checked": "2026-12-31",
+  "keywords": "jack & jones jack & jones male short chino, regular fit, recycled cotton"
+ },
+ {
+  "id": "jack-jones-jjeemil-roll-neck-b07vj3ydmb",
+  "sample": false,
+  "cat": "clothing",
+  "name": "Jack & Jones Jjeemil knit roll-neck jumper (men)",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B07VJ3YDMB?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "A classic roll-neck knit for cold months, sold by Amazon.",
+  "checked": "2026-12-31",
+  "keywords": "jack & jones jack & jones jjeemil knit roll-neck jumper (men)"
+ },
+ {
+  "id": "vasagle-shoe-bench-10-compart-b07zcqvx51",
+  "sample": false,
+  "cat": "furniture",
+  "name": "VASAGLE shoe bench, 10 compartments, 104 x 30 x 48 cm",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B07ZCQVX51?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "An entryway bench with a cushioned seat and shoe storage up to size 44.",
+  "checked": "2026-12-31",
+  "keywords": "vasagle vasagle shoe bench, 10 compartments, 104 x 30 x 48 cm"
+ },
+ {
+  "id": "vasagle-4-in-1-coat-rack-b073s6gy54",
+  "sample": false,
+  "cat": "furniture",
+  "name": "VASAGLE 4-in-1 coat rack with shoe shelf and bench, 183 cm",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B073S6GY54?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "A hallway unit combining coat bar, 9 hooks, shoe shelves and a bench.",
+  "checked": "2026-12-31",
+  "keywords": "vasagle vasagle 4-in-1 coat rack with shoe shelf and bench, 183 cm"
+ },
+ {
+  "id": "vtopmart-drawer-organisers-b0bnl1q49l",
+  "sample": false,
+  "cat": "home",
+  "name": "Vtopmart drawer organisers, 15 pieces, 4 sizes",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B0BNL1Q49L?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "Clear stackable trays you can combine to fit any drawer.",
+  "checked": "2026-12-31",
+  "keywords": "vtopmart vtopmart drawer organisers, 15 pieces, 4 sizes"
+ },
+ {
+  "id": "lifewit-expandable-cutlery-tr-b0fbkt9dv9",
+  "sample": false,
+  "cat": "home",
+  "name": "Lifewit expandable cutlery tray, 7 compartments",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B0FBKT9DV9?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "A cutlery tray that stretches from 24.2 to 40.9 cm wide.",
+  "checked": "2026-12-31",
+  "keywords": "lifewit lifewit expandable cutlery tray, 7 compartments"
+ },
+ {
+  "id": "blukar-rechargeable-led-torch-b0b42r2gkp",
+  "sample": false,
+  "cat": "useful",
+  "name": "Blukar rechargeable LED torch, zoomable",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B0B42R2GKP?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "A USB-rechargeable aluminium torch with 4 modes and a zoom focus.",
+  "checked": "2026-12-31",
+  "keywords": "blukar blukar rechargeable led torch, zoomable"
+ },
+ {
+  "id": "trilancer-cable-labels-35-b0dm5lg3lp",
+  "sample": false,
+  "cat": "useful",
+  "name": "Trilancer reusable cable labels, 35 pieces",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B0DM5LG3LP?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "Write-on, hook-and-loop labels to tell chargers and cables apart.",
+  "checked": "2026-12-31",
+  "keywords": "trilancer trilancer reusable cable labels, 35 pieces"
+ },
+ {
+  "id": "blukar-speed-jump-rope-3m-b08crvg7bb",
+  "sample": false,
+  "cat": "fitness",
+  "name": "Blukar adjustable speed jump rope, 3 m",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B08CRVG7BB?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "A speed rope with ball bearings and non-slip foam handles.",
+  "checked": "2026-12-31",
+  "keywords": "blukar blukar adjustable speed jump rope, 3 m"
+ },
+ {
+  "id": "blackroll-standard-foam-rolle-b003bp5aga",
+  "sample": false,
+  "cat": "fitness",
+  "name": "BLACKROLL Standard foam roller, 30 x 15 cm, medium firmness",
+  "seller": "Amazon",
+  "url": "https://www.amazon.fr/dp/B003BP5AGA?tag=worthpick0c-21",
+  "priceMin": null,
+  "priceMax": null,
+  "deal": null,
+  "returns": "See Amazon's return policy",
+  "halal": null,
+  "why": "A firm foam roller for warm-ups and cool-downs, with a booklet and free app.",
+  "checked": "2026-12-31",
+  "keywords": "blackroll blackroll standard foam roller, 30 x 15 cm, medium firmness"
  }
 ];
 window.WP_DETAILS = {
@@ -906,6 +1290,294 @@ window.WP_DETAILS = {
   "specs": {
    "Brand": "ArtSport",
    "Amazon code (ASIN)": "B09BCLTHQ4"
+  }
+ },
+ "casio-collection-a168wa-b000lakyw8": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "Listing says sold by Amazon US: check delivery and returns",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "Casio",
+   "Amazon code (ASIN)": "B000LAKYW8"
+  }
+ },
+ "timex-wristwatch-unisex-b004vr9hp2": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "Listing title is generic: exact model unclear, confirm on Amazon before buying",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "Timex",
+   "Amazon code (ASIN)": "B004VR9HP2"
+  }
+ },
+ "columbia-powder-lite-ii-jacke-b0cn3t7bkp": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "Listing shows few details: check fit, sizes and colours",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "Columbia",
+   "Amazon code (ASIN)": "B0CN3T7BKP"
+  }
+ },
+ "amazon-essentials-cotton-swea-b079r8jp4z": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "Basic style, rating a little lower than the other picks",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "Amazon Essentials",
+   "Amazon code (ASIN)": "B079R8JP4Z"
+  }
+ },
+ "vasagle-5-tier-bookcase-b08nwq6tql": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "Only 30 cm deep, particleboard panels",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "VASAGLE",
+   "Amazon code (ASIN)": "B08NWQ6TQL"
+  }
+ },
+ "idmarket-utah-bedside-tables-b0d8bzrpw4": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "Small 30 x 30 cm top, particleboard and fabric drawer",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "IDMarket",
+   "Amazon code (ASIN)": "B0D8BZRPW4"
+  }
+ },
+ "iris-ohyama-storage-boxes-b0dbwtfzkb": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "Title says black but one bullet says red: check the colour before buying",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "Iris Ohyama",
+   "Amazon code (ASIN)": "B0DBWTFZKB"
+  }
+ },
+ "upxnbor-touch-bedside-lamp-b0f946yhsz": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "Lesser-known brand, USB ports only 5 V / 2.1 A",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "UPXNBOR",
+   "Amazon code (ASIN)": "B0F946YHSZ"
+  }
+ },
+ "ugreen-nexode-65w-charger-b091brjsrn": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "Does not support some fast-charge protocols (VOOC, Warp Charge and others); UK marketplace seller",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "UGREEN",
+   "Amazon code (ASIN)": "B091BRJSRN"
+  }
+ },
+ "belkin-6-socket-surge-protect-b00nlyv6eq": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "USB output power not shown in the listing",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "Belkin",
+   "Amazon code (ASIN)": "B00NLYV6EQ"
+  }
+ },
+ "proiron-exercise-mat-183x66-b07bkqrwht": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "Bulky to carry; marketplace seller, check delivery and returns",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "PROIRON",
+   "Amazon code (ASIN)": "B07BKQRWHT"
+  }
+ },
+ "suright-fabric-resistance-ban-b09n3sxy4c": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "No resistance in kg in the listing; marketplace seller",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "Suright",
+   "Amazon code (ASIN)": "B09N3SXY4C"
+  }
+ },
+ "casio-collection-la670wea-b007unav6i": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "Listing shows no specs and the seller is a marketplace seller: check size, delivery and returns",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "Casio",
+   "Amazon code (ASIN)": "B007UNAV6I"
+  }
+ },
+ "casio-womens-digital-steel-wa-b0788bzy95": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "Listing title is generic: exact model unclear, confirm on Amazon before buying; marketplace seller",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "Casio",
+   "Amazon code (ASIN)": "B0788BZY95"
+  }
+ },
+ "jack-jones-short-chino-b07jqb8xl6": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "These are shorts, so a warm-weather item: check size and colour",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "JACK & JONES",
+   "Amazon code (ASIN)": "B07JQB8XL6"
+  }
+ },
+ "jack-jones-jjeemil-roll-neck-b07vj3ydmb": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "Fabric composition not read from the listing: check it before buying",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "Jack & Jones",
+   "Amazon code (ASIN)": "B07VJ3YDMB"
+  }
+ },
+ "vasagle-shoe-bench-10-compart-b07zcqvx51": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "Particleboard, only 30 cm deep",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "VASAGLE",
+   "Amazon code (ASIN)": "B07ZCQVX51"
+  }
+ },
+ "vasagle-4-in-1-coat-rack-b073s6gy54": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "Tall (183 cm) and needs assembly; anti-tip wall kit included",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "VASAGLE",
+   "Amazon code (ASIN)": "B073S6GY54"
+  }
+ },
+ "vtopmart-drawer-organisers-b0bnl1q49l": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "Plastic; measure your drawer first; marketplace seller",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "Vtopmart",
+   "Amazon code (ASIN)": "B0BNL1Q49L"
+  }
+ },
+ "lifewit-expandable-cutlery-tr-b0fbkt9dv9": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "Will not fit drawers narrower than 24.2 cm",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "Lifewit",
+   "Amazon code (ASIN)": "B0FBKT9DV9"
+  }
+ },
+ "blukar-rechargeable-led-torch-b0b42r2gkp": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "The 2000L brightness is the seller's claim, not verified; marketplace seller",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "Blukar",
+   "Amazon code (ASIN)": "B0B42R2GKP"
+  }
+ },
+ "trilancer-cable-labels-35-b0dm5lg3lp": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "Only 35 labels, you need your own pen; marketplace seller",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "Trilancer",
+   "Amazon code (ASIN)": "B0DM5LG3LP"
+  }
+ },
+ "blukar-speed-jump-rope-3m-b08crvg7bb": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "Rating a little lower than other picks; marketplace seller",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "Blukar",
+   "Amazon code (ASIN)": "B08CRVG7BB"
+  }
+ },
+ "blackroll-standard-foam-rolle-b003bp5aga": {
+  "about": "Product listed on Amazon.fr. Price, seller, delivery and customer reviews are shown on Amazon.",
+  "pros": [],
+  "cons": [
+   "Small size; marketplace seller: check delivery and returns",
+   "Price and stock change, so check them on Amazon"
+  ],
+  "specs": {
+   "Brand": "BLACKROLL",
+   "Amazon code (ASIN)": "B003BP5AGA"
   }
  }
 };
